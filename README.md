@@ -24,6 +24,7 @@ STEP 5:Include Necessary parameters in each functions.
 <img width="1762" height="292" alt="image" src="https://github.com/user-attachments/assets/362e47de-28df-4c49-a527-29fa7d705414" />
 <img width="1742" height="605" alt="image" src="https://github.com/user-attachments/assets/0842d6d4-04ba-46c2-966e-eb1e94463fa7" />
 <img width="1776" height="400" alt="image" src="https://github.com/user-attachments/assets/e395d582-1f02-490b-a694-a51e7a994f33" />
+<img width="1727" height="592" alt="image" src="https://github.com/user-attachments/assets/cfa77bd4-7c02-41fc-af8e-e49b3cb7a876" />
 
 
 # Result:
